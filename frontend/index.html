@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Real-Time Sign Language Recognition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Real-Time Sign Language Phrase Recognition</h1>
+
+<button onclick="startCamera()">Start Camera</button>
+
+<div class="container">
+
+<video id="video" autoplay></video>
+
+<div class="panel">
+
+<h2>Prediction</h2>
+
+<div id="prediction" class="prediction">
+Waiting...
+</div>
+
+<div class="bar-bg">
+<div id="bar" class="bar-fill"></div>
+</div>
+
+<div id="confidence"></div>
+
+<h3>Recognition Log</h3>
+
+<div id="log"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
