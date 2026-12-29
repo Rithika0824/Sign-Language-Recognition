@@ -120,9 +120,9 @@ source venv/bin/activate
 
 ### 3. Install dependencies
 
-```bash
-pip install opencv-python mediapipe tensorflow numpy
-```
+**```bash
+pip install -r requirements.txt
+```**
 
 ### 4. Run the application
 
